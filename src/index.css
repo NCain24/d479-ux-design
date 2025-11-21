@@ -1,21 +1,46 @@
 :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
   font-weight: 400;
-
   color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
+  color: rgba(0, 0, 0, 0.87);
+  background-color: #f2f2f3ff;
+  max-width: 960px;
 
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+
+  margin: 0 auto;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1em 2em;
+}
+
+.hero {
+  text-align: center;
+  padding: 1em 2em 2em 2em;
+  background-color: #e0e0e0ff;
+  border-radius: 12px;
+  margin-bottom: 2em;
+}
+
+a.nav-link {
+  margin: 0 1em;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.4em 0.8em;
+}
+
+a.nav-link.active {
+  color: #ffffff;
+  background-color: #535bf2;
+  border-radius: 6px;
 }
 
 a {
-  font-weight: 500;
-  color: #646cff;
+  font-weight: 400;
+  color: #000000ff;
   text-decoration: inherit;
 }
 a:hover {
@@ -46,23 +71,20 @@ button {
   cursor: pointer;
   transition: border-color 0.25s;
 }
-button:hover {
-  border-color: #646cff;
-}
+
 button:focus,
 button:focus-visible {
   outline: 4px auto -webkit-focus-ring-color;
 }
 
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
-  }
-  a:hover {
-    color: #747bff;
-  }
-  button {
-    background-color: #f9f9f9;
-  }
+.logo {
+  height: 5em;
+}
+
+.btn-primary {
+  background-color: #64ff95ff;
+  color: black;
+  padding: 0.4em 1em;
+  font-weight: 600;
+  border-radius: 10px;
 }

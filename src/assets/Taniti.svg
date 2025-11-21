@@ -1,0 +1,53 @@
+<!--?xml version="1.0" encoding="UTF-8"?-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">Taniti Tourism Logo</title>
+  <desc id="desc">Island-themed logo with palm trees, sun, island silhouette, waves, and the word Taniti.</desc>
+
+  <defs>
+    <style>
+      :root { --brand:#e87722; --accent:#0f6d6a; --ink:#262626; }
+      .brand { fill: var(--brand); }
+      .accent { fill: none; stroke: var(--accent); stroke-width: 10; stroke-linecap: round; }
+      .ink { fill: var(--ink); }
+    </style>
+    <!-- Palm leaf shape -->
+    <path id="leaf" d="M0,0 C60,-25 120,-25 180,0 C120,15 60,15 0,0 Z" fill="var(--brand)"></path>
+  </defs>
+
+  <!-- Sun -->
+  <circle class="brand" cx="820" cy="150" r="90"></circle>
+
+  <!-- Island -->
+  <path class="brand" d="M240,360 C350,320 520,320 640,350 C700,365 760,365 820,350 C900,330 980,330 1060,360 L1060,400 L240,400 Z"></path>
+
+  <!-- Left palm -->
+  <g transform="translate(520,210) scale(0.8)">
+    <rect x="0" y="40" width="26" height="180" rx="13" fill="#b05d27"></rect>
+    <use href="#leaf" transform="translate(-120,40) rotate(-25) scale(0.9,1)"></use>
+    <use href="#leaf" transform="translate(-110,10) rotate(-5)  scale(0.9,1)"></use>
+    <use href="#leaf" transform="translate(-100,-20) rotate(15)  scale(0.9,1)"></use>
+    <use href="#leaf" transform="translate(-90,-50)  rotate(35)  scale(0.9,1)"></use>
+    <use href="#leaf" transform="translate(-60,-70)  rotate(60)  scale(0.8,1)"></use>
+  </g>
+
+  <!-- Right palm -->
+  <g transform="translate(660,170) scale(1.0)">
+    <rect x="0" y="40" width="28" height="230" rx="14" fill="#b05d27"></rect>
+    <use href="#leaf" transform="translate(-140,20) rotate(-30)"></use>
+    <use href="#leaf" transform="translate(-120,-10) rotate(-10)"></use>
+    <use href="#leaf" transform="translate(-90,-40)  rotate(15)"></use>
+    <use href="#leaf" transform="translate(-50,-65)  rotate(40)"></use>
+    <use href="#leaf" transform="translate(-10,-75)  rotate(65)"></use>
+  </g>
+
+  <!-- Waves -->
+  <path class="accent" d="M300,445 q40,30 80,0 q40,-30 80,0 q40,30 80,0"></path>
+  <path class="accent" d="M680,465 q40,30 80,0 q40,-30 80,0 q40,30 80,0"></path>
+
+  <!-- Wordmark -->
+  <g transform="translate(200,515)">
+    <text x="0" y="0" class="ink" font-family="Trebuchet MS, Segoe UI, Roboto, Arial, sans-serif" font-size="140" font-weight="700" letter-spacing="1.5">
+      Taniti
+    </text>
+  </g>
+</svg>
